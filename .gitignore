@@ -1,0 +1,13 @@
+# Laravel
+/service-booking-backend/vendor/
+/service-booking-backend/.env
+/service-booking-backend/storage/
+/service-booking-backend/bootstrap/cache/
+
+# Node
+/service-booking-frontend/node_modules/
+/service-booking-frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db

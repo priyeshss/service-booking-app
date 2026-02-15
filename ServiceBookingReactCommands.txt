@@ -1,0 +1,40 @@
+npm create vite@latest service-booking-frontend
+
+Use arrow keys ↓ and choose:
+
+React
+
+Next screen will show something like:
+
+Select a variant:
+❯ JavaScript
+  TypeScript
+  JavaScript + SWC
+  TypeScript + SWC
+
+o  Use rolldown-vite (Experimental)?:
+|  No
+|
+*  Install with npm and start now?
+|  > Yes /   No
+—
+
+What This Will Do
+
+Install all dependencies
+
+Automatically run:
+
+npm install
+npm run dev
+
+
+Start your React app immediately
+
+VITE vX.X.X  ready in XXX ms
+
+➜  Local:   http://localhost:5173/
+
+Run this inside service-booking-frontend:
+
+npm install axios react-router-dom

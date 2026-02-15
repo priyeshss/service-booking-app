@@ -1,0 +1,99 @@
+
+//Admin
+{
+  "name": "Admin User",
+  "email": "admin@test.com",
+  "password": "password",
+  "password_confirmation": "password",
+  "role": "admin"
+}
+{
+    "message": "User registered successfully",
+    "access_token": "1|C3DvoIW8qvJv3tvak1vvHibxGrOqmKe3VUJqYgqW2adfa0c4",
+    "token_type": "Bearer"
+}
+
+//Provider
+{
+  "name": "Provider one",
+  "email": "provider1@test.com",
+  "password": "password",
+  "password_confirmation": "password"
+}
+{
+    "message": "User registered successfully",
+    "access_token": "2|ZUduxGdou4hUhB6Dve10IXMjmQq7xVFBmdwVCh4ncd545180",
+    "token_type": "Bearer"
+}
+
+{
+  "name": "Provider two",
+  "email": "provider2@test.com",
+  "password": "password",
+  "password_confirmation": "password"
+}
+{
+    "message": "User registered successfully",
+    "access_token": "15|bswmCCEUi6CfyD60zCQLtIFnWiN4xXjG6ROzhdVMc3cab39d",
+    "token_type": "Bearer"
+}
+
+//Customer
+{
+  "name": "Customer one",
+  "email": "customer1@test.com",
+  "password": "password",
+  "password_confirmation": "password"
+}
+{
+    "message": "User registered successfully",
+    "access_token": "3|sknHtJ6Zt2Wtm2rTq3gDdfKhdC8exDlOPXwDZYL349ff0d7f",
+    "token_type": "Bearer"
+}
+
+{
+  "name": "Customer Two",
+  "email": "customer2@test.com",
+  "password": "password",
+  "password_confirmation": "password"
+}
+{
+    "message": "User registered successfully",
+    "access_token": "4|yFhntGtjIXGFIhv1UrxDvdQxm3SDUt5QZNkgY1gt5e5109c3",
+    "token_type": "Bearer"
+}
+
+{
+  "name": "Customer Three",
+  "email": "customer4@test.com",
+  "password": "password",
+  "password_confirmation": "password"
+}
+{
+    "message": "User registered successfully",
+    "access_token": "5|oqcTlH870JPIZfTeNyAknnHOlXFPY4uDXNy6483zc74ab7c8",
+    "token_type": "Bearer"
+}
+
+{
+  "name": "Customer Four",
+  "email": "customer5@test.com",
+  "password": "password",
+  "password_confirmation": "password"
+}
+
+{
+    "message": "User registered successfully",
+    "access_token": "6|BXJ4WNuRIINAMqApUaMHis3aI3iOqJz96XAhp4b60fe8f26a",
+    "token_type": "Bearer"
+}
+
+//Priyesh
+{
+  "name": "Priyesh Nine",
+  "email": "surtipriyesh9@gmail.com",
+  "password": "Priyesh@123",
+  "password_confirmation": "Priyesh@123"
+}
+
+
