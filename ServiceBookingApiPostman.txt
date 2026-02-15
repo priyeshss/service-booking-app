@@ -65,7 +65,7 @@
 
 {
   "name": "Customer Three",
-  "email": "customer4@test.com",
+  "email": "customer3@test.com",
   "password": "password",
   "password_confirmation": "password"
 }
@@ -77,7 +77,7 @@
 
 {
   "name": "Customer Four",
-  "email": "customer5@test.com",
+  "email": "customer4@test.com",
   "password": "password",
   "password_confirmation": "password"
 }

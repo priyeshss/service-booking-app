@@ -18,6 +18,7 @@ public function register(Request $request)
     $request->validate([
         'name' => 'required|string|max:255',
         'email' => 'required|email|unique:users',
+        'phone' => 'required|string|max:20',
         'password' => 'required|min:6|confirmed',
         'role' => 'nullable|in:admin,provider,customer',
     ]);
@@ -25,8 +26,9 @@ public function register(Request $request)
     $user = User::create([
         'name' => $request->name,
         'email' => $request->email,
+        'phone' => $request->phone, // ✅ ADD THIS
         'password' => Hash::make($request->password),
-        'role' => $request->role ?? 'customer', // 👈 FIX
+        'role' => $request->role ?? 'customer',
     ]);
 
     $token = $user->createToken('auth_token')->plainTextToken;
@@ -35,8 +37,10 @@ public function register(Request $request)
         'message' => 'User registered successfully',
         'access_token' => $token,
         'token_type' => 'Bearer',
+        'user' => $user
     ], 201);
 }
+
 
 public function login(Request $request)
 {
